@@ -1,0 +1,89 @@
+# Private AI workflow files
+AGENTS.md
+HANDOFF.md
+local_ai_notes.md
+docs/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.env
+*.secret
+*.secrets
+secrets/
+secret/
+credentials/
+*.key
+*.pem
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+**/.venv/
+venv/
+env/
+.pytest_cache/
+**/.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Node / frontend
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+dist/
+build/
+out/
+.next/
+.cache/
+*.tsbuildinfo
+
+# Local system files
+.DS_Store
+Thumbs.db
+*.log
+logs/
+
+# IDE/editor
+.vscode/
+.idea/
+
+# Data and generated outputs
+data/private/
+data/raw/
+outputs/
+generated/
+exports/
+reports/generated/
+
+# Databases
+*.sqlite
+*.sqlite3
+*.db
+
+# Large/model files
+*.onnx
+*.pt
+*.pth
+*.gguf
+*.safetensors
+
+# Temporary files
+tmp/
+temp/
+**/temp/
+*.tmp
+*.temp
+~$*
+
+# Nested project/template workspaces
+agent-ready-project-template/.venv/
+agent-ready-project-template/.pytest_cache/
+agent-ready-project-template/temp/
